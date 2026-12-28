@@ -15,7 +15,6 @@
 
 <p align="center">
   <a href="https://transifyr.app">🌐 Website</a> · 
-  <a href="https://transifyr.app/buy">💎 Buy License</a> · 
   <a href="https://transifyr.app/update">⬇️ Download</a> · 
   <a href="https://transifyr.app/faq">❓ FAQ</a>
 </p>
